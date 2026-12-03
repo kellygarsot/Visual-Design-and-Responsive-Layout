@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Contact North Star Bakery with a question or a pre-order request.">
+  <title>Contact and Pre-Orders | North Star Bakery</title>
+</head>
+<body>
+  <header>
+    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo">
+    <h1>Contact and pre-orders</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="request-heading">
+      <h2 id="request-heading">Send us a request</h2>
+      <p>Use this form to ask a question or request a pickup. Submitting a request does not complete a purchase; our team will contact you to confirm availability and details.</p>
+      <form action="#" method="post">
+        <p>
+          <label for="customer-name">Your name</label>
+          <input type="text" id="customer-name" name="customer-name" autocomplete="name" required minlength="2">
+        </p>
+        <p>
+          <label for="customer-email">Email address</label>
+          <input type="email" id="customer-email" name="customer-email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="pickup-date">Preferred pickup date</label>
+          <input type="date" id="pickup-date" name="pickup-date" required>
+        </p>
+        <fieldset>
+          <legend>What can we help you with?</legend>
+          <p><input type="radio" id="preorder" name="request-type" value="pre-order" required><label for="preorder">Pre-order request</label></p>
+          <p><input type="radio" id="question" name="request-type" value="general-question"><label for="question">General question</label></p>
+        </fieldset>
+        <p>
+          <label for="item-details">Items and order details</label>
+          <textarea id="item-details" name="item-details" rows="5" required minlength="5" aria-describedby="details-help"></textarea>
+          <small id="details-help">Include the item, quantity, size, and any decoration details that may help us respond.</small>
+        </p>
+        <p>
+          <label for="allergy-notes">Allergy notes, if applicable</label>
+          <textarea id="allergy-notes" name="allergy-notes" rows="3"></textarea>
+        </p>
+        <button type="submit">Send request</button>
+      </form>
+    </section>
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">Location and hours</h2>
+      <address>North Star Bakery<br>125 North Star Avenue<br>Minneapolis, MN</address>
+      <p>Monday–Saturday, 7:00 a.m.–6:00 p.m.; Sunday, 8:00 a.m.–2:00 p.m.</p>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery, 125 North Star Avenue, Minneapolis, MN</p>
+    <p>Hours: Monday–Saturday, 7:00 a.m.–6:00 p.m.; Sunday, 8:00 a.m.–2:00 p.m.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
