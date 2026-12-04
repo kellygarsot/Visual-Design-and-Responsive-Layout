@@ -103,7 +103,7 @@ footer p { margin: 0; }
 /* Touchstone 4: saved products and field-level validation feedback */
 .favorites-panel { background: #fff; }
 .favorites-panel ul { margin: 0.5rem 0 1rem; padding-left: 1.25rem; }
-.favorites-panel li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0.45rem 0; }
+.favorites-panel li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.75rem; margin: 0.45rem 0; }
 .favorite-button[aria-pressed="true"] { background: var(--charcoal); }
 .remove-favorite { padding: 0.35rem 0.65rem; font-size: 0.9rem; }
 .field-error { color: var(--brown); font-weight: 700; }
