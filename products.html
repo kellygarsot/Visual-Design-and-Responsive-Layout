@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <meta name="description" content="Explore North Star Bakery's breads, pastries, and celebration cakes.">
   <title>Our Products | North Star Bakery</title>
 </head>
@@ -14,7 +15,7 @@
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Our Products</a></li>
+        <li><a href="products.html" aria-current="page">Our Products</a></li>
         <li><a href="about.html">Our Story</a></li>
         <li><a href="contact.html">Contact and Pre-Orders</a></li>
       </ul>
@@ -22,26 +23,45 @@
   </header>
   <main>
     <p>Our menu is made in small batches. Availability may change during the day; contact us to ask about a product or plan a pickup.</p>
+    <section class="favorites-panel" aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your saved items</h2>
+      <p id="favorites-summary" aria-live="polite">You have not saved any items yet.</p>
+      <ul id="favorites-list"></ul>
+      <a href="contact.html" id="favorites-contact-link">Ask us about your saved items</a>
+    </section>
     <section class="product-grid" aria-labelledby="bread-heading">
       <h2 id="bread-heading">Breads</h2>
       <article>
         <h3>Signature Loaf</h3>
         <img src="media/bakery-signature-loaf_c.png" alt="North Star Bakery's golden Signature Loaf with a crisp crust">
         <p>A hearty, crusty loaf for breakfast, sandwiches, or the family table. Typical price range: $6–$10.</p>
+        <button type="button" class="favorite-button" data-favorite-button="signature-loaf" aria-pressed="false">Save Signature Loaf</button>
       </article>
       <article>
         <h3>Daily breads</h3>
         <img src="media/bakery-bread_c(1).png" alt="Freshly baked artisan breads arranged on a bakery counter">
         <p>Ask about the day's rolls and loaves. Typical price range: $3–$12 depending on size and variety.</p>
+        <button type="button" class="favorite-button" data-favorite-button="daily-breads" aria-pressed="false">Save daily breads</button>
       </article>
     </section>
-    <section aria-labelledby="pastry-heading">
+    <section class="product-grid" aria-labelledby="pastry-heading">
       <h2 id="pastry-heading">Pastries</h2>
-      <p>Choose from rotating morning pastries made for a quick commute treat or a slow weekend breakfast. Typical price range: $3–$7 each.</p>
+      <article>
+        <h3>Morning pastries</h3>
+        <p>Choose from rotating morning pastries made for a quick commute treat or a slow weekend breakfast. Typical price range: $3–$7 each.</p>
+        <button type="button" class="favorite-button" data-favorite-button="morning-pastries" aria-pressed="false">Save morning pastries</button>
+      </article>
     </section>
-    <section aria-labelledby="cake-heading">
+    <section class="product-grid" aria-labelledby="cake-heading">
       <h2 id="cake-heading">Cakes</h2>
-      <p>Our team can help with celebration cakes in several sizes and flavors. Typical price range: $28–$75; final pricing depends on size and decoration.</p>
+      <article>
+        <h3>Celebration cakes</h3>
+        <p>Our team can help with celebration cakes in several sizes and flavors. Typical price range: $28–$75; final pricing depends on size and decoration.</p>
+        <button type="button" class="favorite-button" data-favorite-button="celebration-cakes" aria-pressed="false">Save celebration cakes</button>
+      </article>
+    </section>
+    <section aria-labelledby="custom-heading">
+      <h2 id="custom-heading">Plan a custom order</h2>
       <p>For custom requests, use the <a href="contact.html">pre-order and inquiry form</a>. Prices are estimates; no online checkout is available.</p>
     </section>
   </main>
@@ -51,7 +71,7 @@
     <nav aria-label="Footer navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Our Products</a></li>
+        <li><a href="products.html" aria-current="page">Our Products</a></li>
         <li><a href="about.html">Our Story</a></li>
         <li><a href="contact.html">Contact and Pre-Orders</a></li>
       </ul>
