@@ -99,3 +99,14 @@ footer p { margin: 0; }
   main > section, main > figure { padding: 1.75rem; }
   footer { flex-direction: row; justify-content: space-between; text-align: left; padding: 1.25rem max(2rem, calc((100% - 68rem) / 2)); }
 }
+
+/* Touchstone 4: saved products and field-level validation feedback */
+.favorites-panel { background: #fff; }
+.favorites-panel ul { margin: 0.5rem 0 1rem; padding-left: 1.25rem; }
+.favorites-panel li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0.45rem 0; }
+.favorite-button[aria-pressed="true"] { background: var(--charcoal); }
+.remove-favorite { padding: 0.35rem 0.65rem; font-size: 0.9rem; }
+.field-error { color: var(--brown); font-weight: 700; }
+.field-error:empty { display: none; }
+input[aria-invalid="true"], textarea[aria-invalid="true"], #request-type-group[aria-invalid="true"] { border: 2px solid var(--brown); }
+.form-status { padding-top: 0.35rem; font-weight: 700; }
